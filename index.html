@@ -80,6 +80,7 @@ else if(s.run>=3)say='Three or more strikes in a row. The pinsetter is asking fo
 else if(s.gut>=6)say='The gutters had a busy night with you. They will miss you next time.';
 else if(s.x>=4)say=s.x+' strikes. Somewhere a pin is telling its children about you.';
 else if(s.x===0&&s.sp>=3)say='No strikes, but you cleaned up '+s.sp+' times. Quietly dangerous.';
+else if(old.length&&g.score>=o.avg+15)say='That is '+s_(Math.round(g.score-o.avg),'pin')+' above your usual '+n0(o.avg)+'. The pins would like a word.';
 else if(old.length&&g.score<o.avg-8)say='Below your usual '+n0(o.avg)+'. Blame the shoes. Everyone does.';
 else say=old.length?'Your average before this was '+n0(o.avg)+'. Solid and steady.':'This is your starting line. Now there is something to beat.';
 let tip=null;if(g.whole){const nines=g.frames.filter(f=>f[0]==='9').length,ninesMade=g.frames.filter(f=>f.startsWith('9/')).length;
