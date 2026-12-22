@@ -1,5 +1,5 @@
 // Bowlin Players Club: keeps the app itself on the phone so it opens at once, even without internet. Scores are never stored here.
-const V='bowlin-club-6',F=['./','index.html','logo.png','logo-big.png','icon-192.png','icon-512.png','app.webmanifest'];
+const V='bowlin-club-7',F=['./','index.html','logo.png','logo-big.png','club-192.png','club-512.png','app.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('bowlin-club-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
