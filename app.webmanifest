@@ -10,17 +10,17 @@
  "theme_color": "#1a1d1f",
  "icons": [
   {
-   "src": "club-pin-192.png",
+   "src": "white-pin-192.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "club-pin-512.png",
+   "src": "white-pin-512.png",
    "sizes": "512x512",
    "type": "image/png"
   },
   {
-   "src": "club-pin-maskable.png",
+   "src": "white-pin-maskable.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
